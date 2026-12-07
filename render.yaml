@@ -1,0 +1,29 @@
+# Render.com Blueprint — "New +" -> "Blueprint" ብለህ ይህን repo ስታገናኝ
+# ድረ-ገፁን (web service) እና ዳታቤዙን (PostgreSQL) በራስ-ሰር ይፈጥርልሃል።
+databases:
+  - name: tiam-db
+    plan: free
+    databaseName: tiam
+    user: tiam
+
+services:
+  - type: web
+    name: tiam-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: tiam-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FIRST_ADMIN_USERNAME
+        value: admin
+      - key: FIRST_ADMIN_PASSWORD
+        sync: false        # Render dashboard ላይ ራስህ ትሞላዋለህ (secret)
+      - key: CORS_ORIGINS
+        value: "*"

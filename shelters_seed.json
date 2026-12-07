@@ -1,0 +1,4818 @@
+[
+  {
+    "code": "AA05-01-A00803",
+    "name": "ማሰልጠኛ ሃና ማርያም አየርጠየና ጀሞ ቀኝ መነሻ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00804",
+    "name": "ማሰልጠኛ ሃና ማርያም አየርጤና ጀሞ ቀኝ መነሻ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00806",
+    "name": "ገላን ኮንደሚንየም አልያንስ ባስ ፓርክ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00807",
+    "name": "ገላን ኮንደሚንየም አልያንስ ባስ ፓርክ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00808",
+    "name": "ሳሪስ አቦ ስታዲየም ባስ ማቆሚያ ቀኝ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00809",
+    "name": "ሳሪስ አቦ ስታዲየም ባስ ማቆሚያ ቀኝ  2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00810",
+    "name": "ሳሪስ አቦ ስታዲየም ባስ ማቆሚያ ግራ 3",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00811",
+    "name": "ሳሪስ አቦ ስታዲየም ባስ ማቆሚያ ግራ 4",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00812",
+    "name": "ሳሪስ አቦ ስታዲየም ባስ ማቆሚያ ግራ 5",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00813",
+    "name": "ገላን ኮንደሚንየም ግራ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00814",
+    "name": "ገላን ኮንደሚንየም ግራ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00817",
+    "name": "ገላን ኮንደሚንየም ግራ 4",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00819",
+    "name": "ገላን ኮንደሚንየም ግራ 5",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00826",
+    "name": "ሳሪስ አቦ ቡልቡላ መነሻ ቀኝ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00832",
+    "name": "አቃቂ ሌስፔራንስ አዳሪ ት/ቤት ግራ ክንፍ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00835",
+    "name": "ቅሊንጦ ማረሚያ ቤት ቀኝ ክንፍ 3",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00836",
+    "name": "ቅሊንጦ ማረሚያ ቤት ቀኝ ክንፍ 4",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00837",
+    "name": "የሺ ቶታል ወደ ቱሉዲምቱ (ኦማር መስጊድ)",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00840",
+    "name": "ቅሊንጦ ወደ መገናኛ አውቶቢስ መነሻ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00841",
+    "name": "ቅሊንጦ ወደ መገናኛ አውቶቢስ መነሻ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00843",
+    "name": "ዩኒሳ ዩኒቨርሲቲ",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00847",
+    "name": "አዲስ አበባ ዩኒቨርሲቲ ግራ ክንፍ 3",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00848",
+    "name": "ተስፋ መንደር (ከሮድ ት/ቤት)",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00849",
+    "name": "ቃሊቲ ሄንከን ቢራ ግራ ክንፍ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00850",
+    "name": "ቃሊቲ ሄንከን ቢራ ግራ ክንፍ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00851",
+    "name": "ኮዬ ሚካኤል ቤተክርስትያን ወደ ቅሊንጦ",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00852",
+    "name": "ሰላም ሰፈር ( ንግድ ባንክ ፊት ለፊት)",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00793",
+    "name": "ገላን ኮንደሚንየም ወደ ሃይሌ ጋርመንት 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00795",
+    "name": "ገላን ኮንደሚንየም ወደ ዩኒሳ ድልድይ ስር",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00796",
+    "name": "ሳሪስ ከሬስ አንጅነሪንግ ፊት ለፊት 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00797",
+    "name": "ሳሪስ ከሬስ አንጅነሪንግ ፊት ለፊት 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00798",
+    "name": "ሳሪስ ዩኒቨርሳል ሌዘር ፋብሪካ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00799",
+    "name": "ሳሪስ ከሬስ አንጅነሪንግ ፊት ለፊት 3",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00800",
+    "name": "ሳሪስ ዩኒቨርሳል ሌዘር ፋብሪካ ቃሊቲ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00801",
+    "name": "ገላን ኮንደሚንየም ቀኝ መነሻ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00805",
+    "name": "ቃሊቲ ባቡር ጣቢያ መነሻ",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00815",
+    "name": "ገላን ተክለሃየማኖት ታፍ ኦየል 3",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00816",
+    "name": "ሳሪስ እርሻ ሰብል ዌር ሃውስ",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መጠነኛ ግጭት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00818",
+    "name": "ሳሪስ እርሻ ሰብል ዌር ሃውስ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00820",
+    "name": "ሳሪስ እርሻ ሰብል ዌር ሃውስ በተቃራኒ 3",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00821",
+    "name": "ሳሪስ ለእርሻ ሰብል ዌር ሃውስ በተቃራኒ 4",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00822",
+    "name": "ሳሪስ አቦ አየር ጤና የቀኝ መነሻ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00823",
+    "name": "ሳሪስ አቦ አየር ጤና የቀኝ መነሻ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00824",
+    "name": "ሳሪስ አቦ ወደ መገናኛ ታክሲ መነሻ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00825",
+    "name": "ሳሪስ አቦ ወደ መገናኛ ታክሲ መነሻ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00838",
+    "name": "ዩኒሳ አደባባይ ወደ ገላን",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00842",
+    "name": "ቅሊንጦ ኮንደሚንየም ሳይንስና ቴክኖሎጂ መገንጠያ አካባቢ",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00845",
+    "name": "አዲስ አበባ ዩኒቨርሲቲ  ቀኝ ክንፍ 1",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00846",
+    "name": "አዲስ አበባ ዩኒቨርሲቲ ቀኝ ክንፍ 2",
+    "sub_city": "አቃቂ ቃሊቲ",
+    "shelter_type": "አይነት 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለውም",
+    "name": "ዊንጌት ተርሚናል ውስጥ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ዊንጌት ተርሚናል ውስጥ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A0060",
+    "name": "አወሊያ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A0066",
+    "name": "ጉለሌ ፋና ት/ቤት",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለውም",
+    "name": "ጭማድ (አወሊያ)",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00069",
+    "name": "አስኮ ጨረታ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00071",
+    "name": "እያሱ ጸበል",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ሳንሱሲ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00076",
+    "name": "ሳንሱሲ ሞንቶሰሪ ት/ቤት",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00075",
+    "name": "አስኮ ጥቁር አባይ 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00074",
+    "name": "አስኮ ጥቁር አባይ 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00073",
+    "name": "አስኮ ጥቁር አባይ 3",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00077",
+    "name": "አስኮ አዲስ ሰፈር",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00078",
+    "name": "አሚር መስኪድ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00079",
+    "name": "አሚር መስኪድ(ዳግማዊ ብርሃን ቁ 2 ት/ቤት)",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ሚኪሊላንድ ብረጭቆ ኮንደምንየም",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ሚኪሊላንድ ብረጭቆ ኮንደምንየም",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00080",
+    "name": "ብርጭቆ  ማርሚያም",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00081",
+    "name": "ብርጭቆ  በግ ተራ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00082",
+    "name": "ብርጭቆ  40/60 ኮንዶሚኒየም",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00083",
+    "name": "ጠሮ ትራፊክ ሰፈር አደባባይ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00084",
+    "name": "ጠሮ ትራፊክ ሰፈር",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A000724",
+    "name": "ጀነራል ዊንጌት ት/ቤት",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A000725",
+    "name": "አበራ ሆቴል",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አጠና ተራ(ወ12)ድልድይ ውስጥ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "ጣራው ተገጥሞ ያላለቀ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00718",
+    "name": "አጠና ተራ(ወ12)",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "ጣራው ተገጥሞ ያላለቀ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00720",
+    "name": "ዊንጌት ጀርባ በር",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፊናንስ ሰፈር 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፊናንስ ሰፈር 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ግሩም ሆስፒታል 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ግሩም ሆስፒታል 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አ.አ.ዩ አክሊሉ ለማ ዩኒቨርሲቲ 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አ.አ.ዩ አክሊሉ ለማ ዩኒቨርሲቲ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "ጣራው ተገጥሞ ያላለቀ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለውም",
+    "name": "አዲስ ከተማ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ኮልፌ ድልድይ እ ጭማድ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ቢላል መስኪድ 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ቢላል መስኪድ 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ጌሴም ባርናሬስቶራንት 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ጌሴም ባርናሬስቶራንት 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "መሳለሚያ መድሀኒያአለም መጫኛ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "መሳለሚያ እሳት አደጋ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "የካቲት23 ሁለተኛ ት/ቤት 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "የካቲት23 ሁለተኛ ት/ቤት 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ዜድ ሙዚቃ ቤት(አውቶቡስተራ)",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00457",
+    "name": "አንዋር መስኪድ 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00458",
+    "name": "አንዋር መስኪድ 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አዲስከተማ ት/ቤት 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አዲስከተማ ት/ቤት 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፓስተር ዴቭ ባር",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00502",
+    "name": "ቀኝ አዝማች ቀ/ጊዮርጊስ ት/ቤት",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ቅዱስ ጳውሎስ ሆስፒታል",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፓስተር ከጳውሎስ ተሻግሮ",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00697",
+    "name": "ኮልፌ ሁለተኛ ደረጃ ት/ቤት 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00698",
+    "name": "ኮልፌ ሁለተኛ ደረጃ ት/ቤት 2",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ዊንጌት ተርሚናል ውስጥ 1",
+    "sub_city": "አዲስ ከተማ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00685",
+    "name": "አለምባንክ ኪዳነምህረት ቤተክርስትያን",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00687",
+    "name": "ትሮፒካል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00688",
+    "name": "አለምባንክ መነሻ 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00689",
+    "name": "አለምባንክ መነሻ 1",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00686",
+    "name": "ዓለምባንክ ኪዳነምህረት 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00684",
+    "name": "ከአየር ጤና ወደ አለምባንክ ከኢባድ ራህማን መስጊድ ፊትለፊት",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00683",
+    "name": "ከአየር ጤና ወደ አለምባንክ ከኢባድ ራህማን መስጊድ ተሻግሮ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00682",
+    "name": "አየር ጤና ት/ቤት",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00680",
+    "name": "አየር ጤና ተርሚናል መንገድ ዳር 1",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00681",
+    "name": "አየር ጤና ተርሚናል መንገድ ዳር 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አየር ጤና ተርሚናል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አየር ጤና ተርሚናል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አየር ጤና ተርሚናል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አየር ጤና ተርሚናል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አየር ጤና ተርሚናል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አየር ጤና ሳሚ ካፌ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00636",
+    "name": "ዘነበወርቅ ድልድይ ስር",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00736",
+    "name": "ዘነበወርቅ ድልድይ ስር",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ዘነበወርቅ ድልድይ ተሻግሮ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ዘነበወርቅ ድልድይ ታቦት ማደሪያ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00694",
+    "name": "ወይራሰፈር 1",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00695",
+    "name": "ወይራሰፈር 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00727",
+    "name": "ኮልፌ መብራት ሃይል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00728",
+    "name": "ኮልፌ መሰረት እድገት ት/ቤት",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00729",
+    "name": "ሆላንድ ኢንባሲ መታጠፊያ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00677",
+    "name": "ሆላንድ ኢንባሲ ወደቀራኒዮ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00676",
+    "name": "አይመን ህንፃ 1",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00675",
+    "name": "አይመን ህንፃ 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00673",
+    "name": "ቀራንዮ አደባባይ 1",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00674",
+    "name": "ቀራንዮ አደባባይ 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00670",
+    "name": "ወይብላ ማርያም",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00671",
+    "name": "የሺደበሌ 1",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00672",
+    "name": "የሺደበሌ 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00690",
+    "name": "ቤቴል ሩሚ በርገር",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00669",
+    "name": "ኮልፌ ጨረታ 1",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00668",
+    "name": "ኮልፌ ጨረታ 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00666",
+    "name": "አስኮጨረታ3",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00667",
+    "name": "አስኮጨረታ4",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00665",
+    "name": "ቀራንዮ ጦጣ ገደል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00664",
+    "name": "ቀራንዮ መድሀኒአለም መውጫ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00659",
+    "name": "ቀራንዮ ግሪን ሰፈር",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00657",
+    "name": "ጦር ሀይሎች ሜድሮክ ክዊንስ 1",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00658",
+    "name": "ጦር ሀይሎች ሜድሮክ ክዊንስ 2",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00656",
+    "name": "ጦርሃይሎች ወደ ቀራንዮ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00732",
+    "name": "ጦርሃይሎች ሙሉ ወንጌል",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00734",
+    "name": "አጉስታ ወይራ መግቢያ",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00735",
+    "name": "ኮልፌ ፖሊስ መምሪያ(አጉስታ አካባቢ)",
+    "sub_city": "ኮልፌ ቀራንዮ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ገርጂ ማርያም (ገርጂ ወረዳ)",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ገርጂ ቶቶት (አንበሳ ፊትለፊት)",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00556",
+    "name": "ገርጂ ቶቶት (ገርጂ ኖክ)",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ኮሪያ ሆስፒታል (ገርጂ ኮሪያ ሆስፒታል)",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00606",
+    "name": "ገርጂ ወረቀት ፋብሪካ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00572",
+    "name": "ገርጂ ርብቃ ሆቴል ፊትለፊት",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00571",
+    "name": "ገርጂ ርብቃ ሆቴል ፊትለፊት",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00608",
+    "name": "ገርጂ ርብቃ አጠገብ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00607",
+    "name": "ገርጂ ርብቃ አጠገብ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00105",
+    "name": "ገርጂ ተርሚናል ውስጥ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00039",
+    "name": "ገርጂ ተርሚናል ውስጥ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00047",
+    "name": "ገርጂ ተርሚናል ውስጥ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00158",
+    "name": "ገርጂ ተርሚናል ውስጥ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ጎሮ አደባባይ(ትምህርት ቤት ፊትለፊት)",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00564",
+    "name": "የረር",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00530",
+    "name": "የረር",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00519",
+    "name": "አለማየው ህንፃ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00618",
+    "name": "ቦሌ ሚካኤል",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00619",
+    "name": "ቦሌ ሚካኤል",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00611",
+    "name": "ቦሌ ኤርፖርት ድርጅት",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00612",
+    "name": "ቦሌ ኤርፖርት ድርጅት 2",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00616",
+    "name": "ቦሌ እስካይ ላይት",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00617",
+    "name": "ቦሌ እስካይ ላይት",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለውም",
+    "name": "ሩዋንዳ (ቦሌ ሩዋንዳ)",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00651",
+    "name": "ቦሌ ቡልቡላ",
+    "sub_city": "ቦሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00440",
+    "name": "አያት አደባባይ ወደ አራብሳ ጫፍ (ከበደክትፎ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00444",
+    "name": "አያት ፀበል ቄራ እንጅነሪንግ ህንፃ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00446",
+    "name": "አያት አደባባይ ጫፍ (ከፀበል ወደ አያት)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00445",
+    "name": "አያት አደባባይ በስተቀኝ (ከፀበል ወደ አያት)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00443",
+    "name": "አያት ፀበል መግቢያ 1",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00442",
+    "name": "አያት ፀበል መግቢያ 2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00441",
+    "name": "መቄዶንያ አጥር",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00343",
+    "name": "አያት ኮ/ም ፖሊስ ጣቢያ 2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00344",
+    "name": "አያት ኮ/ም ፖሊስ ጣቢያ 3",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00342",
+    "name": "አያት ኮ/ም ፖሊስ ጣቢያ 1",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00341",
+    "name": "አያት 49  40/60 ኮ/ም ኤዶም ዳቦ/ኦሮሚያ ባንክ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00340",
+    "name": "አያት 49  40/60 ኮ/ም ኤዶም ዳቦ/ኦሮሚያ ባንክ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00345",
+    "name": "ከሜቄዶንያ ቀጥሎ አያት ፖሊስ ጣቢያ ጫፍ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00339",
+    "name": "49  40/60 ኮ/ም A (ከአያት ወደ 49",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00338",
+    "name": "49 ማዞሪያ በስተግራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00337",
+    "name": "49 ማዞሪያ በስተግራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00336",
+    "name": "49 ማዞሪያ በስተግራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00329",
+    "name": "49 ማዞሪያ በስተግራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00346",
+    "name": "አያት አደባባይ ጫፍ ወደ ጣፎ መነሻ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00347",
+    "name": "አያት አደባባይ ጫፍ ወደ ጣፎ መነሻ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00042",
+    "name": "ጣፎ ክብር ድመና ቸርች",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00348",
+    "name": "ጣፎ እድገት ጮራ 2ኛ ደረጃ ት/ቤት",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00364",
+    "name": "ጣፎ አቢሲኒያ ባንክ 1",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00365",
+    "name": "ጣፎ አቢሲኒያ ባንክ 2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00362",
+    "name": "ጣፎ ወረዳ13 ጤና ጣቢያ በር(ከጣፎ ወደ አያት)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "ጣፎ ወረዳ13 ጤና ጣቢያ በር(ከጣፎ ወደ አያት)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00349",
+    "name": "ጣፎ ወረዳ13 ጤና ጣቢያ ተሻግሮ ከአያት ወደ ጣፎ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00350",
+    "name": "ጣፎ ወረዳ13 ጤና ጣቢያ ተሻግሮ ከአያት ወደ ጣፎ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00360",
+    "name": "ጣፎ ኮ/ም በር 1 በተቃራኒ (ከጣፎ ወደ አያት ከጤና ጣቢያ ቀድሞ የሚገኝ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "ጣፎ ኮ/ም በር 1 በተቃራኒ (ከጣፎ ወደ አያት ከጤና ጣቢያ ቀድሞ የሚገኝ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00358",
+    "name": "ጣፎ መብራት ሀይል ተሻግሮ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "ጣፎ መብራት ሀይል ተሻግሮ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00351",
+    "name": "ጣፎ መብራት ሀይል  1",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00352 (ተነቀለ)",
+    "name": "ጣፎ መብራት ሀይል  2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00353 (የተነቀለ)",
+    "name": "ጣፎ ኮ/ም በር 4 (ከአያት  ወደ ጣፎ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "ጣፎ ኮ/ም በር 4 (ከአያት ወደ ጣፎ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "ጣፎ ኮ/ም በር 4 በተቃራኒ (ከጣፎ ወደ አያት)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "ጣፎ ኮ/ም በር 4 በተቃራኒ (ከጣፎ ወደ አያት)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00576",
+    "name": "የካ አበዶ ሳራአንፖል 1",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00577",
+    "name": "የካ አበዶ ሳራ አንፖል 2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "የካ አባዶ መስቀለኛ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00578",
+    "name": "ገደራ ጤና ጣቢያ 1",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00580",
+    "name": "ገደራ ጤና ጣቢያ 3",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00579",
+    "name": "ገደራ ጤና ጣቢያ 2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "የካ አባዶ G7 ከአደባባይ ሶስተኛው መጠለያ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "የካ አባዶ G7 ከአደባባይ የመጀመሪያ መጠለያ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "የካ አባዶ G7 ከአደባባይ ሁለተኛው መጠለያ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "የካ አባዶ P-13 ከመጨረሻ የመጀመሪያ መጠለያ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "የካ አባዶ P-13 ከመጨረሻ 2ኛው መጠለያ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "የካ አባዶ P-13 ከመጨረሻ 3ኛው መጠለያ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "የካ አባዶ P-13 ከመጨረሻ 4ኛው መጠለያ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00422",
+    "name": "አያት ተስፉ ሲኒማ (ሞል)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00423",
+    "name": "ሰሚት 72 Dalol ነዳጅ ማደያ ቀጥሎ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00424",
+    "name": "ሰሚት ዋርካ 2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00425",
+    "name": "ሰሚት ዋርካ 2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00008",
+    "name": "ሰሚት ኮ/ም በር 2 ጊዮርጊስ ቤ/ክ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00006",
+    "name": "ሰሚት ኮ/ም  በር 2 በስተግራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00007",
+    "name": "ሰሚት ኮ/ም  በር 2 በስተግራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00004",
+    "name": "ሰሚት መከላከያ  ማኒፋክቸሪኒግ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00005",
+    "name": "ሰሚት መከላከያ  ማኒፋክቸሪኒግ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00001",
+    "name": "ሰሚት ኮ/ም 3ኛ በር ከውጪ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00003",
+    "name": "ሰሚት ኮ/ም 3ኛ በር ከውጪ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00311",
+    "name": "ሰሚት ኮ/ም 3ኛ በር ውስጥ አውቶቡስ መነሻ1",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00312",
+    "name": "ሰሚት ኮ/ም 3ኛ በር ውስጥ አውቶቡስ መነሻ2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00313",
+    "name": "ሰሚት ልዩ ዳቦ A",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00314",
+    "name": "ሰሚት ልዩ ዳቦ B",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00315",
+    "name": "ሰሚት ትግስቱ ስጋ ቤት",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00316",
+    "name": "ሰሚት ትግስቱ ስጋ ቤት",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00317",
+    "name": "ሰሚት ኮ/ም ጨርቆስ 1 (ጤና ጣቢያ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00318",
+    "name": "ሰሚት ኮ/ም ጨርቆስ 2 (ጤና ጣቢያ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00439",
+    "name": "ሰሚት ዋርካ 1 (በሰሚት ኮ/ም በኩል)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "ንቡ ሚካኤል ወደ አራብሳ ጫፍ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "ንቡ ሚካኤል ወደ አያት ጫፍ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00330 (የተነቀለ)",
+    "name": "ቦሌ  አራብሳ  ሰፈራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00331",
+    "name": "ቦሌ  አራብሳ  ሰፈራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00332",
+    "name": "ቦሌ  አራብሳ  ጨርቆስ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00327 (የተነቀለ)",
+    "name": "አራብሳ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00328",
+    "name": "አራብሳ አለምገነት",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "አራብሳ ገብርኤል",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የሌለው",
+    "name": "አራብሳ ገብርኤል",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00325",
+    "name": "አራብሳ ገብርኤል",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00323",
+    "name": "አራብሳ መብራት ሀይል",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00324",
+    "name": "አራብሳ መብራት ሀይል",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00322",
+    "name": "አራብሳ ኬላ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "አራብሳ ኬላ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00320",
+    "name": "አራብሳ ኬላ(ውሀ ኬላ)",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00447",
+    "name": "አያት አደባባይ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00448",
+    "name": "አያት አደባባይ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00449",
+    "name": "አያት አደባባይ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣም የተጎዱ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00450",
+    "name": "አያት አደባባይ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00471",
+    "name": "መሪ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00494",
+    "name": "መሪ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00495",
+    "name": "አያት አደባባይ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00496",
+    "name": "አያት አደባባይ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00193",
+    "name": "ካራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 2",
+    "status_note": "በጣም/ማስታወቂያ ቦርድ የተጎዳ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00589",
+    "name": "ወሰን",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "ካራ ሚካኤል",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "ካራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "መለያ ቁ.የተገነጠለ",
+    "name": "ጎሮ ሰፈራ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "በጣምየተጎዳ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00319",
+    "name": "ሰሚት",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00325",
+    "name": "አራብሳ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00334",
+    "name": "አራብሳ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00333",
+    "name": "አራብሳ",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00503",
+    "name": "ጎሮ ት/ቤት 1",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00504",
+    "name": "ጎሮ ት/ቤት 2",
+    "sub_city": "ለሚ ኩራ",
+    "shelter_type": "Type 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ቶታል አርመን ግቢ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00637",
+    "name": "ቶታል 3ቁጥር ማዞሪያ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00063",
+    "name": "ረሽያ ፖሊስ ጣቢያ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00062",
+    "name": "ድልድይ መሸጋገሪያ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00711",
+    "name": "ጦርሀይሎች ተርሚናል- 3",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00712",
+    "name": "ጦርሀይሎች ተርሚናል -4",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00714",
+    "name": "ጦርሀይሎች 18 ማዞሪያ መሄጃ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00713",
+    "name": "ጦርሀይሎች 18 ማዞሪያ መሄጃ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00715",
+    "name": "ሆላንድ ኢንባሲ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "ተክለሀይማኖት መናፈሻ-2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ጥቁር አንበሳ ሜትሮሎጂ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "የልብ ህሙማን ማዕከል",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ተግባረ ዕድ ት/ቤት ጀርባ -2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00555",
+    "name": "ቢጂአይ ፊት ለፊት -1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00553",
+    "name": "ፌደራል ፖሊስ/ፌደራል ቤቶች ዕ/ቤት-2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ባልቻ ሆስፒታል ተሻግሮ-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "ባልቻ ሆስፒታል ተሻግሮ-2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ጨፌ ሜዳ (ውሀና ፍሳሽ አጠገብ)-2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00163",
+    "name": "ቀይ ኮከብ መታሰቢያ-3",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "አሜን ሆስፒታል አጠገብ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "አ/አ ኡኒቨርስቲ ሀንፃ ኮሌጅ ፊት ለፊት-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "የተባበሩት አጠገብ(ጦር ሀይሎች)",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "መኮንኖች ክበብ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "ሀንፃ ኮሌጅ ተሻግሮ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ልደታ መሬት አስተዳደር-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ልደታ መሬት አስተዳደር-2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "አብነት ደቡብ ሆቴል-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "አብነት ሜክሲኮ መጫኛ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ተክለሀይማኖት-መናፈሻ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00045",
+    "name": "ኢፋም ጉሚ ቡናናሻይ/ብስራተ ገብርኤል ወረድ ብሎ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00044",
+    "name": "ኢፋርም ፋርማል",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00709",
+    "name": "ጦርሀይሎች ተርሚናል- 1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00710",
+    "name": "ጦርሀይሎች ተርሚናል- 2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "አሜን ሆስፒታል ፊት ለፊት",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "አ/አ ዩኒቨርሲቲ ህንፃ ኮሌጅ በር",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ልደታ ፍ/ቤት-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ልደታ ፍ/ቤት-2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "ልደታ መሬት አስተዳደር-4",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ልደታ መሬት አስተዳደር-3",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "አብነት ደቡብ ሆቴል-2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "አብነት ወደ አ/ተራ መጫኛ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ተክለሀይማኖት መናፈሻ-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "ተክለሀይማኖት -1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ሜክሲኮ ጎማ ቁጠባ",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ሜክሲኮ ተግባረዕድ ጀርባ-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00554",
+    "name": "ሜክሲኮ ቢጂአይ ፍት ለፊት -2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00552",
+    "name": "ፌደራል ፖሊስ/ፌደራል ቤቶች ዕ/ቤት-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ባልቻ ሆስፒታል  -1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለም",
+    "name": "ባልቻ ሆስፒታል  -2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለም",
+    "name": "ጨፌ ሜዳ (ውሀና ፍሳሽ አጠገብ)-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00162",
+    "name": "ጥቁር አንበሳ ፊት ለፊት -2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00161",
+    "name": "ጥቁር አንበሳ ፊት ለፊት -1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00156",
+    "name": "ብሔራዊ ቲያትር-2",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00157",
+    "name": "ብሔራዊ ቲያትር-1",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00158",
+    "name": "ሸበሌ መንገዶች ፊት ለፊት",
+    "sub_city": "ልደታ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00469",
+    "name": "ካቶልክ እርዳታ ማእከል",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00470",
+    "name": "ካቶልክ እርዳታ ማእከል",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ነጋሽ ማተሚያ",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ጀነራል ዊንገት አደባባይ  -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ጀነራል ዊንገት አደባባይ  -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ጀነራል ዊንገት አደባባይ  -3",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ፓስተር ምርመራ   -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ፓስተር ምርመራ   -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "መዳንዓለም ት/ቤት    -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "መዳንዓለም ት/ቤት    -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ጳዉሎስ ሆስፒታል      -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ጳዉሎስ ሆስፒታል      -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ጉለሌ እጽዋት ማእከል በር  -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00723",
+    "name": "ጉለሌ እጽዋት ማእከል በር   -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ጉለሌ እጽዋት ማእከል   -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ጉለሌ እጽዋት ማእከል    -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ሸጎሌ አዉቶብስ ዲፖት    -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ሸጎሌ አዉቶብስ ዲፖት    -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ድልበር ባስ ማቆሚያ",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00721",
+    "name": "ጉለሌ በረ ተራ",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ፀሐይ ጮራ",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ስፔን ኢምባስ",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "አሚጎንያ ት/ቤት",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "አድሱ ገበያ /Noc/A",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "አድሱ ገበያ /Noc/B",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "አድሱ ገበያ     -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "አድሱ ገበያ      -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00072",
+    "name": "አስኮ",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ሳንሱስ ተርሚናል A",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ሳንሱስ ተርሚናል B",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ሳንሱስ ተርሚናል C",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "ሳንሱስ ተርሚናል D",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00070",
+    "name": "እያሱ ጸበል",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00068",
+    "name": "ጨረታ",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00020",
+    "name": "አወልያ  በስተቀኝ",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለዉም",
+    "name": "(ሀይሌ ጋርመንት ሰፈራ)ክዳኔ ምህረት ቤ/ክርስትያን",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለዉም",
+    "name": "(ሀይሌ ጋርመንት ሰፈራ)ክዳኔ ምህረት ቤ/ክርስትያን",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 3",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00277",
+    "name": "ኦሮሚያ ፍርድ ቤት    -1",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00276",
+    "name": "ኦሮሚያ ፍርድ ቤት    -2",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": null,
+    "name": "ጉለሌ ፋና ት/ቤት",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00275",
+    "name": "ጀረመን  ቋንቋ ተናጋርዎች ት/ቤት",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00278",
+    "name": "አደዋ አደባባይ 05",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00279",
+    "name": "አደዋ አደባባይ 05",
+    "sub_city": "ጉለሌ",
+    "shelter_type": "አይነት 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00460",
+    "name": "ዮሀንስ ቤ/ክርስቲያን",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00461",
+    "name": "ዮሀንስ ቤ/ክርስቲያን",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00462",
+    "name": "ዮሀንስ ቤ/ክርስቲያን",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00463",
+    "name": "ራስ ደስታ ሆስፒታል",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00464",
+    "name": "ራስ ደስታ ሆስፒታል",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00465",
+    "name": "እንቁላል ፋብሪካ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00466",
+    "name": "እንቁላል ፋብሪካ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00467",
+    "name": "እንቁላል ፋብሪካ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00468",
+    "name": "ኪያሚድ ኮሌጅ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00248",
+    "name": "አፄፋሲል ት/ቤት",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00249",
+    "name": "ጊዮርጊስ ቤተክርስቲያን",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00250",
+    "name": "ጊዮርጊስ ቤተክርስቲያን",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00252",
+    "name": "ቀለም ወርቅ ት/ቤት",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00253",
+    "name": "ቀለም ወርቅ ት/ቤት",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00254",
+    "name": "ቀለም ወርቅ ት/ቤት",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00255",
+    "name": "የአዳም ዘውድ ሆቴል",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00256",
+    "name": "ሳሬም ሆቴል",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00257",
+    "name": "ሳሬም ሆቴል",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00454",
+    "name": "ጊዮርጊስ ማዘጋጃ(አቡነ ጴጥስ)",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00455",
+    "name": "ጊዮርጊስ ማዘጋጃ(አቡነ ጴጥስ)",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00459",
+    "name": "አትክልት ተራ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00541",
+    "name": "4ኪሎ ት/ት ሚኒስቴር",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00542",
+    "name": "4ኪሎ ት/ት ሚኒስቴር",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00222",
+    "name": "ሚኒሊክ ሆስፒታል የካ ፓርክ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00223",
+    "name": "ሚኒሊክ ሆስፒታል የካ ፓርክ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00259",
+    "name": "ሚኒሊክ ሆስፒታል",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00260",
+    "name": "ጃንሜዳ መከላከያ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00261",
+    "name": "ጃንሜዳ መከላከያ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00262",
+    "name": "ጃን ሜዳ ቴሌ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00263",
+    "name": "ያሬድ ሙዚቃ  ት/ቤት",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00264",
+    "name": "ያሬድ ሙዚቃ ት/ቤት",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00258",
+    "name": "አቧሬ አደባባይ",
+    "sub_city": "አራዳ",
+    "shelter_type": "Type  2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00583",
+    "name": "እራስ መኮንን ድልድይ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00584",
+    "name": "ወሰን ኮንደሚንየም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00585",
+    "name": "ወሰን ኮንደሚንየም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00588",
+    "name": "ስም የለውም(ወሰንሚካኤል)",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አራራ ት ኮተቤ -1",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አራራ ት ኮተቤ -2",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "አራራ ት ኮተቤ -3",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00590",
+    "name": "ስም የለውም(ወሰንኮንዶሚንየም)",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00591",
+    "name": "ሂልሳይድ ት/ቤት",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00592",
+    "name": "ሂልሳይድ ት/ቤት",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00594",
+    "name": "ኢትዮ ቻይና ኮንዶሚኒየም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00595",
+    "name": "ኢትዮ ቻይና ኮንዶሚኒየም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00593",
+    "name": "ስም የለውም(ኢትዮ ቻይና ተሻግሮ)",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00596",
+    "name": "ላም በረት መናሀሪያ ወደ መገናኛ መጫኛ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00597",
+    "name": "ላም በረት ወደ መገናኛ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00600",
+    "name": "ስም የለውም(ወተት ሀብት)",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00601",
+    "name": "ስም የለውም(ወተት ሀብት)",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00602",
+    "name": "ስም የለውም(ወተት ሀብት)",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00191",
+    "name": "ሾላ ገበያ ወረዳ -5",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00192",
+    "name": "ሾላ ገበያ ወረዳ -5",
+    "sub_city": "የካ",
+    "shelter_type": "Type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00220",
+    "name": "ሚኒሊክ ሆስፒታል መናፈሻ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00221",
+    "name": "ሚኒሊክ ሆስፒታል መናፈሻ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00285",
+    "name": "ፈረንሳይ ብረት ድልድይ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00283",
+    "name": "ፈረንሳይ ቦኖውሃ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00284",
+    "name": "ፈረንሳይ ቦኖውሃ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00280",
+    "name": "ፈረንሳይ ኤምባሲ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00281",
+    "name": "ፈረንሳይ ኤምባሲ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00289",
+    "name": "ህዝባዊ ሰራዊት ትምህርት ቤት",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "ቤላ ጣልያን ኤምባሲ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "ቤላ ጣልያን ኤምባሲ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00219",
+    "name": "ቀበና ኪዳነምህረት",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00190",
+    "name": "ሲግናል ንግድ ባንክ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00188",
+    "name": "ሲግናል ኮንደሚንየም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00187",
+    "name": "ሲግናል ኮንደሚንየም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00189",
+    "name": "ሲግናል ኮንደሚንየም ፍሬሽ ኮርነር",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00497",
+    "name": "ዲያስቦራ አደባባይ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00498",
+    "name": "ዲያስቦራ አደባባይ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00499",
+    "name": "ዲያስቦራ አደባባይ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-AA00500",
+    "name": "ዲያስቦራ አደባባይ",
+    "sub_city": "የካ",
+    "shelter_type": "Type-3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "ቁጥር የለውም",
+    "name": "መገናኛ ተርሚናል ውስጥ ስም የለውም",
+    "sub_city": "የካ",
+    "shelter_type": "Type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00152",
+    "name": "ሜክሲኮ ሸበሌ ፊት ለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00151",
+    "name": "ሜክሲኮ ሸበሌ ፊት ለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00150",
+    "name": "ሜክሲኮ ሸበሌ ፊት ለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00149",
+    "name": "ሜክሲኮ ሸበሌ ፊት ለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00101",
+    "name": "ቡልጋሪያ ሚካኤል(አፍሪካ ህብረት)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00102",
+    "name": "ቡልጋሪያ ሚካኤል",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00143",
+    "name": "ቡልጋሪያ ታቦት ማደሪያ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00148",
+    "name": "ፈለገ ዮርዳኖስ ት/ቤት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00147",
+    "name": "ፈለገ ዮርዳኖስ ት/ቤት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00146",
+    "name": "ፈለገ ዮርዳኖስ ት/ቤት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00366",
+    "name": "ሳንጆሴፍ ት/ቤት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00367",
+    "name": "ሳንጆሴፍ ት/ቤት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00003",
+    "name": "ስታዲየም ላሊበላ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00004",
+    "name": "ስታዲየም ላሊበላ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ስታዲየም",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለውም",
+    "name": "ስታዲየም",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 3",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00169",
+    "name": "ስታዲየም ጊዮን ፊለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00168",
+    "name": "ስታዲየም ጊዮን ፊለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00170",
+    "name": "ስታዲየም ጊዮን",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00171",
+    "name": "ስታዲየም ጊዮን",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00562",
+    "name": "ሜክሲኮ ቡናና ሻይ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00561",
+    "name": "ሜክሲኮ ቡናና ሻይ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00156",
+    "name": "ሜክሲኮ ኮሜርስ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00155",
+    "name": "ሜክሲኮ ኮሜርስ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00185",
+    "name": "ብሄራዊ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00164",
+    "name": "አምባሳደር  መከላከያ ፊትለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00165",
+    "name": "አምባሳደር  መከላከያ ፊትለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "አምባሳደር ሃራንቤ ሆቴል",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፊንፊኔ(ዘውዲቱ)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፊንፊኔ(ዘውዲቱ)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፊንፊኔ (ፍልውሃ)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፊንፊኔ (ፍልውሃ)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፊንፊኔ (ፍልውሃ)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ፊንፊኔ (ፍልውሃ)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም",
+    "name": "ራማ ባንክ መግቢያ ኦሮሚያ ቢሮ ፊትለፊት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 3",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00172",
+    "name": "አሳዬ ት/ቤት (ደንበል ያሬድ መሄጃ)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 3",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00173",
+    "name": "አሳዬ ት/ቤት ደንበል ቦሌ መሄጃ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00382",
+    "name": "መስከረም ማዞሪያ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00368",
+    "name": "መሻለኪያ ቴሌ ጋራዥ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00381",
+    "name": "ግሎባል ሆቴል",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00369",
+    "name": "ግሎባል ሆቴል ፊለፊት(ሀዲድ ተሸግሮ)",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 2",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00370",
+    "name": "አጎና ሲኒማ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00371",
+    "name": "አጎና ሲኒማ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00380",
+    "name": "ሰናይ ክሊኒክ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00174",
+    "name": "ያሬድ አደባባይ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00142",
+    "name": "ጨርቆስ ቴሌ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00144",
+    "name": "ጨርቆስ አፀደ ህፃናት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00145",
+    "name": "ጨርቆስ አፀደ ህፃናት",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት የማይሰጥ",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05-01-A00547",
+    "name": "ሂልተን",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00548",
+    "name": "ሂልተን",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05-01-A00546",
+    "name": "ውጭ ጉዳይ",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ማይሰት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለውም",
+    "name": "ራዲሰን ሆቴል",
+    "sub_city": "ቂርቆስ",
+    "shelter_type": "Tyep 1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00626",
+    "name": "ጀርመን አደባባይ(ወደ ጀሞ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00627",
+    "name": "ጀርመን አደባባይ 1(ሚካኤል ድልድይ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00628",
+    "name": "ጀርመን አደባባይ 2(ሚካኤል ድልድይ) መሄጃ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00629",
+    "name": "ጀሞ አደባባይ 1(አድማስ ዩንቨርሲቲ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00630",
+    "name": "ጀሞ አደባባይ 1(አድማስ ዩንቨርሲቲ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00739",
+    "name": "ጀርመን አደባባይ 1(ሚካኤል ድልድይ)መመለሻ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00740",
+    "name": "ጀርመን አደባባይ 1(ሚካኤል ድልድይ)መመለሻ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም/አልተለጠፈበትም",
+    "name": "መካኒሳ ኮንዶሚኒየም (amigo)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00087",
+    "name": "ቆሬ መከላከያ አመራር 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00088",
+    "name": "ቆሬ መከላከያ አመራር 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00086",
+    "name": "ቆሬ አምስት ቁጥር ማዞሪያ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00085",
+    "name": "ቆሬ አምስት ቁጥር ማዞሪያ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00089",
+    "name": "ቆሬ ኮንዶሚኒየም 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-3",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00090",
+    "name": "ቆሬ ኮንዶሚኒየም 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-2",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00091",
+    "name": "ቆሬ ኮንዶሚኒየም 3",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00631",
+    "name": "ቅዱስ ጊርጊስቴኒስ አካዳሚ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00632",
+    "name": "ቅዱስ ጊርጊስ ቴኒስ አካዳሚ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00534",
+    "name": "ጀሞ አፍሪካ ህንፃ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00533",
+    "name": "ጀሞ አፍሪካ ህንፃ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00420",
+    "name": "ጀሞ 1 አውቶቡስ መነሻ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00530",
+    "name": "ጀሞ 1አውቶቡስ መነሻ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00410",
+    "name": "ጀሞ መስታወት ፋብሪካ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 -  A00415",
+    "name": "ጀሞ መስታወት ፋብሪካ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00409",
+    "name": "ጀሞ መስታወትፋብሪካ 3",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00411",
+    "name": "ጀሞ 3አውቶቡስ መነሻ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00412",
+    "name": "ጀሞ 3አውቶቡስ መነሻ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00413",
+    "name": "ጀሞ መስታወትፋብሪካ (ፊት ለፊት) 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00414",
+    "name": "ጀሞ መስታወትፋብሪካ (ፊት ለፊት) 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00416",
+    "name": "ጀሞ መስታወትፋብሪካ (ፊት ለፊት) 3",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00417",
+    "name": "ጀሞ 1ታክሲ ተራ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00418",
+    "name": "ጀሞ 1 ታክሲ ተራ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00419",
+    "name": "ጀሞ 67 ቁጥር ማዞሪያ (ጀሞ 1 ታክሲ ተራ 3)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00531",
+    "name": "ጀሞ ሳባ ህንፃ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00532",
+    "name": "ጀሞ ቻምፒዮንስአካዳሚ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00536",
+    "name": "ጀሞ ጤና ጣቢያ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00535",
+    "name": "ጀሞ ጤና ጣቢያ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00092",
+    "name": "ጀሞ ቅ/ሚካኤል(ጎሚስታ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00399",
+    "name": "ለቡ ሴፍወይሱፔር ማርኬት 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00400",
+    "name": "ለቡ ሴፍወይሱፔር ማርኬት 3",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00404",
+    "name": "ለቡ ሀርመኒ እንጨት ሥራ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00405",
+    "name": "ለቡ መድኃኔዓለም 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00406",
+    "name": "ለቡ መድኃኔዓለም 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00040",
+    "name": "ጀሞ አዋሽ ባንክ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00041",
+    "name": "ጀሞ አዋሽ ባንክ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00042",
+    "name": "ጀሞ ጉልት 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00043",
+    "name": "ጀሞ ጉልት 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00408",
+    "name": "ጀሞ መድኃኔዓለም 3",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00407",
+    "name": "ጀሞ መድኃኔዓለም 4",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00403",
+    "name": "ጀሞ ቫርኔሎ ሪል ስቴት1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00402",
+    "name": "ጀሞ ቫርኔሎ ሪል ስቴት2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00401",
+    "name": "ለቡ ሴፍ ወይሱፕር ማርኬት 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00059",
+    "name": "ሐና ማርያምቀለበት(ሜክሲኮ ተራ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A000620",
+    "name": "ሃይሌ ጋርመንት 3(ዛሚሊክ ጁስ ፋብሪካ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A000621",
+    "name": "ሃይሌ ጋርመንት 4(ዛሚሊክ ጁስ ፋብሪካ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00701",
+    "name": "ሃይሌ ጋርመንት  አደባባይ 1(Africa CDC)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00699",
+    "name": "ሃይሌ ጋርመንት  አደባባይ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00390",
+    "name": "ሰፈራ አደባባይ 1(115 መነሻ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00391",
+    "name": "ሰፈራ አደባባይ 2(115 መነሻ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00392",
+    "name": "ሃይሌ ጋርመንት  አደባባይ 1(ቶታል ፊት ለፊት)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00393",
+    "name": "ሃይሌ ጋርመንት  አደባባይ 2(ቶታል ፊት ለፊት)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00700",
+    "name": "ሐና ማርያምቀለበት (ወደ ማሰልጠኛ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00389",
+    "name": "ሐና ማርያም ሸማቾች(ወረዳ 11)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00388",
+    "name": "ሐና ኪዳነምህረት ጸበል",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00386",
+    "name": "ኮከብ ዱቄት ፋብካ(ወደ ሳሪስ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00387",
+    "name": "ኮከብ ዱቄት ፋብካ(ወደ ሐና)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type-1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00385",
+    "name": "ላፍቶ ገነትኮንዶሚኒያም 1(ላፍቶ በታች)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00384",
+    "name": "ላፍቶ ደሴት ኮንዶሚኒያም 1(ላፍቶ በታች)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00730",
+    "name": "ጎፋ መብራት ኃይልኮንዶሚኒየም 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00731",
+    "name": "ጎፋ መብራት ኃይል ኮንዶሚኒየም 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00395",
+    "name": "ጋኪ እንጂነሪንግ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00383",
+    "name": "ጎፋ ቴክኒክና ሙያ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00094",
+    "name": "ጎፋ ታቦት ማደሪያ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00093",
+    "name": "ጎፋ ካምብ",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -3",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00372",
+    "name": "ጎተራ ኦይል ሊቢያ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00373",
+    "name": "ጎተራ ኦይል ሊቢያ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00374",
+    "name": "ንፋስ ስልክቴክኒክና ሙያ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00375",
+    "name": "ንፋስ ስልክቴክኒክና ሙያ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00376",
+    "name": "ካዲስኮ ሲዳማ ባር 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00377",
+    "name": "ካዲስኮ ሲዳማ ባር 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -2",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00378",
+    "name": "ቅ/ዮሴፍ ቤ/ክመካነ መቃብር 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00379",
+    "name": "ቅ/ዮሴፍ ቤ/ክመካነ መቃብር 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00053",
+    "name": "ቅ/ዮሴፍ ቤተክርስቲያን ድልድይ 1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00052",
+    "name": "ቅ/ዮሴፍ ቤተ ክርስቲያን ድልድይ 2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A000706",
+    "name": "ሳሪስ አዲስ ሰፈር(ወደ ቦሌ)",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "AA05 - 01 - A00708",
+    "name": "ቅ/ዮሴፍ ቤተ ክርስቲያን",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "AA05 - 01 - A00707",
+    "name": "ቅ/ዮሴፍ ቤተክርስቲያን",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "አገልግሎት ላይ ያለ",
+    "status": "active"
+  },
+  {
+    "code": "የለውም/አልተለጠፈበትም",
+    "name": "ሰፈራ አትክልት ተራ ተርሚናል -1",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  },
+  {
+    "code": "የለውም/አልተለጠፈበትም",
+    "name": "ሰፈራ አትክልት ተራ ተርሚናል-2",
+    "sub_city": "ን/ስ/ላፍቶ",
+    "shelter_type": "type -1",
+    "status_note": "መነሳት ያለበት",
+    "status": "needs_attention"
+  }
+]
